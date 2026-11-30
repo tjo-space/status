@@ -1,7 +1,7 @@
 url: http://any.ingress.tjo.cloud:1337/healthz
 status: up
 code: 200
-responseTime: 285
-lastUpdated: 2026-11-29T03:34:09.098Z
+responseTime: 359
+lastUpdated: 2026-11-30T04:00:49.301Z
 startTime: 2025-01-07T17:38:06.651Z
 generator: Upptime <https://github.com/upptime/upptime>
