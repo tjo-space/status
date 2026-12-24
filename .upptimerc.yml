@@ -13,14 +13,6 @@ sites:
     url: https://cloud.tjo.space/status.php
   - name: photos.tjo.space
     url: https://photos.tjo.space/api/server/ping
-  - name: chat.tjo.space
-    url: https://chat.tjo.space
-  - name: matrix.chat.tjo.space
-    url: https://matrix.chat.tjo.space/health
-  - name: webhook.chat.tjo.space
-    url: https://webhook.chat.tjo.space
-    expectedStatusCodes:
-      - 404 # Not Found
   - name: id.tjo.space
     url: https://id.tjo.space
   - name: code.tjo.space
